@@ -82,10 +82,5 @@ Exemplo de produto:
 }
 ```
 
-## Entrega e demonstração
-1. Crie um repositório público ou privado no GitHub e envie a pasta do projeto.
-2. No vídeo de até 5–7 minutos, demonstre cadastro, login, criar/listar/editar/excluir produto e, se possível, acesso ao Swagger.
-3. Coloque o link do vídeo no README e envie um arquivo `.txt` ou `.md` com os links do repositório e do vídeo.
-
 ## Integrantes
 - Álvaro Garcia Siqueira
