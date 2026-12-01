@@ -1,0 +1,4 @@
+import {Routes,Route,Navigate,Link,useNavigate} from 'react-router-dom';import Login from './pages/Login';import Register from './pages/Register';import Products from './pages/Products';
+function Guard({children}){return localStorage.getItem('token')?children:<Navigate to="/login" replace/>}
+export default function App(){const nav=useNavigate();function logout(){localStorage.removeItem('token');localStorage.removeItem('nome');nav('/login');}
+return <><header><Link className="brand" to="/">Gestão de Produtos</Link>{localStorage.getItem('token')&&<button className="out" onClick={logout}>Sair</button>}</header><main><Routes><Route path="/login" element={<Login/>}/><Route path="/register" element={<Register/>}/><Route path="/" element={<Guard><Products/></Guard>}/><Route path="*" element={<Navigate to="/"/>}/></Routes></main><footer>Projeto acadêmico • React + Spring Boot</footer></>}
